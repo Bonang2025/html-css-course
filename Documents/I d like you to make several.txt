@@ -1,0 +1,5 @@
+Make the landing page resposive to desktops and larger screens
+
+1. Put the heading 'Expert Dentist in Bloemfontien' to the left and the benefit points under the heading
+2. Place the hero image (Dr MC Molapos picture) on the right side of the heading and benefit points. Enlarge the image so it aligns properly with the text to the left
+3. Place the call to action

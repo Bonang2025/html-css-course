@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.suggest.suggestOnTriggerCharacters": false,
+  "typescript.suggest.enabled": false,
+  "javascript.suggest.enabled": false
+}

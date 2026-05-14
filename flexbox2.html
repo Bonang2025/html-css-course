@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Flexbox Prac</title>
+  <style>
+    .search-bar {
+      border-radius: 99px;
+      border: none;
+      flex: 1;
+      margin-left: 50px;
+      margin-right: 50px;
+      max-width: 500px;
+    }
+
+    .button {
+      color: white;
+      background-color: purple;
+      border-style: solid;
+      border-width: 1px;
+      border-color: white;
+      padding: 8px;
+      font-family: Arial;
+      font-weight: 600;
+    }
+
+    .header {
+      background-color: purple;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      padding-left: 8px;
+      padding-right: 8px;
+      justify-content: space-between;
+    }
+
+    .home {
+      color: white;
+      font-family: Arial;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <p class="home"> Home</p>
+    <input class="search-bar" type=seach placeholder="Search">
+    <button class="button">Download</button>
+  </div>
+
+
+</body>
+
+</html>
